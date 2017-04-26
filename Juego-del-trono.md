@@ -1,5 +1,4 @@
 Similar a **_juegos del hambre_**, en el cual la condición es no ir al sanitario hasta concluir con una acción o tarea designada a ti mismo. Existen 3 modalidades:
-
 * la del (1) 
 * la del (2)
 * ambas
