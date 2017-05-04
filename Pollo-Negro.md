@@ -1,4 +1,4 @@
-Pollo de carne color grisáceo parduzco servido en restaurantes de comida rápida como KFC. Tras un empanizado crujiente y bien hecho se esconde una carne chorreando líquido similar al agua, aceite y liga.
+Carne de pollo color grisáceo parduzco servido en restaurantes de comida rápida como KFC. Tras un empanizado crujiente y bien hecho se esconde una carne chorreando líquido similar al agua, aceite y liga.
 Especulamos que dicha variedad de líquidos es producto de alguna gelatina inyectada al pollo para aumentar su peso. Es característico que el plato bajo la pieza de pollo negro desarrolle una mancha extraña conjunta de asquerosos fluídos.
 
 -- Editar p después --
